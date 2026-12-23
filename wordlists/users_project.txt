@@ -1,1 +1,14 @@
-
+root
+ubuntu
+admin
+user
+test
+dev
+guest
+postgres
+mysql
+support
+operator
+backup
+ftp
+www-data
