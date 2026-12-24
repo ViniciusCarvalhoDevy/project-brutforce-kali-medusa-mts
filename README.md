@@ -43,7 +43,7 @@ Todo o laboratório foi montado no **Oracle VirtualBox**, com as três máquinas
 | Controlador USB | OHCI, EHCI (sem filtros de dispositivo ativos) |
 | Pastas compartilhadas | Nenhuma |
 
-![Configuração da VM Ubuntu no VirtualBox](images/00-vm-ubuntu-configuracao-virtualbox.png)
+![Configuração da VM Ubuntu no VirtualBox]
 
 ## Ferramentas utilizadas
 
@@ -66,7 +66,7 @@ ping 192.168.56.101 -c 4
 
 4 pacotes enviados, 0% de perda — alvo acessível.
 
-![Teste de conectividade](images/images/img-01-connective.png)
+![Teste de conectividade](images/img-01-connective.png)
 
 ### 2. Enumeração de serviços
 
